@@ -1,0 +1,44 @@
+body{
+    background-color: #DBD8D4;
+    padding-left: 15vh;
+    padding-right: 15vh;
+}
+
+p{
+    color: #665544;
+    text-align: center;
+    letter-spacing: 0.5px;
+    font-size: 17px;
+    margin-top: 0px;
+}
+img{
+    float: left;
+    /* display: flex; */
+    margin: 12px;
+    border: whitesmoke solid 8px;
+    border-bottom: whitesmoke solid 16px;
+}
+
+#images{
+margin-left:auto ;
+margin-right: auto;
+display: flex;
+justify-content: center;
+
+}
+#images2{
+margin-left:auto ;
+margin-right: auto;
+display: flex;
+justify-content: center;
+
+}
+#title{
+display: flex; 
+justify-content: center;
+border: none;   
+}
+#logo{
+    border: none;
+    margin-top: 23px;
+}
